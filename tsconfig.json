@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "es6",                      // нужен для браузера
+    "rootDir": "src",                     // где .ts файлы
+    "outDir": "dist",                     // куда положить .js
+    "strict": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}

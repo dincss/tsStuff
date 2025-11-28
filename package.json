@@ -1,0 +1,20 @@
+{
+  "name": "ts-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "live-server": "^1.2.2",
+    "serve": "^14.2.4",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "concurrently \"tsc --watch\" \"live-server --watch=index.html,dist --port=3000\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
